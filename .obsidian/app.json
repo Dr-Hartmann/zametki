@@ -5,5 +5,12 @@
   "newLinkFormat": "relative",
   "showUnsupportedFiles": true,
   "attachmentFolderPath": "./img",
-  "promptDelete": false
+  "promptDelete": false,
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "1",
+    "downscalePercent": 100
+  }
 }
