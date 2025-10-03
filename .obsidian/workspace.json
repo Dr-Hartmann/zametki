@@ -11,10 +11,14 @@
             "id": "9abcc8352ddad593",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "1. Треееееееееееш/Личное/Стихи/Родные места.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Родные места"
             }
           }
         ]
@@ -161,7 +165,7 @@
       "random-note:Открыть случайную заметку": false
     }
   },
-  "active": "9abcc8352ddad593",
+  "active": "50bea6127e54eef2",
   "lastOpenFiles": [
     "1. Треееееееееееш/Теория разработки программного обеспечения/(СА и ППО) Спецификация, архитектура и проектирование программного обеспечения.md",
     "1. Треееееееееееш/ТРПО_1.png.md",
