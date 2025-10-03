@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "5. Шаблоны/Простая.md",
+                "file": "1. Треееееееееееш/Стихи/Родные места.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Простая"
+              "title": "Родные места"
             }
           }
         ]
@@ -156,5 +156,17 @@
     }
   },
   "active": "dd0f2586b27ed9a0",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "1. Треееееееееееш/Deep Learning/Влияние аугментации данных на точность моделей.md",
+    "1. Треееееееееееш/Стихи/Родные места.md",
+    "1. Треееееееееееш/Стихи",
+    "1. Треееееееееееш/Deep Learning/Аксоны и дендриты.md",
+    "1. Треееееееееееш/Мобильное программирование.md",
+    "1. Треееееееееееш/Без названия.md",
+    "1. Треееееееееееш/Python/Python.md",
+    "1. Треееееееееееш/CSharp/EFCore/Entity Framework Core.md",
+    "1. Треееееееееееш/CSharp/EFCore/Простой пример сущности.md",
+    "1. Треееееееееееш/CSharp/EFCore/Паттерн Repository и DDD (Domain-Driven Design).md",
+    "5. Шаблоны/Простая.md"
+  ]
 }
