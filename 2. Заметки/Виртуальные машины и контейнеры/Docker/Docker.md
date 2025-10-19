@@ -13,18 +13,31 @@
 1. `wsl --version` - проверить версию WSL, иначе скачать.
 2. Скачать Docker с [официального сайта](https://docs.docker.com/desktop/setup/install/windows-install/) и установить.
 
+## Get Started
+
+```shell
+docker run -d -p 8080:8080 docker/welcome-to-docker
+```
+
 | Команда                                                | Действие                                                                            |
 | ------------------------------------------------------ | ----------------------------------------------------------------------------------- |
-| `docker run -d -p 8080:80 docker/welcome-to-docker`    | тест корректности установки                                                         |
 | `docker run -it ubuntu`                                | запуск (скачивание) дистрибутива Ubuntu                                             |
 | `docker build -t my-image .`                           | для сборки образа **my-image**; перейти в каталог с Dockerfile                      |
-| `docker version`                                       | версия                                                                              |
 | `docker run --rm my-image bash`                        | проверка с заходом в консоль (`CMD` не сработает)                                   |
 | `docker run -it --rm -v D:/docker-work:/data my-image` | запуск с монтированием локальной директории во время работы образа (`ls -lh /data`) |
 |                                                        |                                                                                     |
 |                                                        |                                                                                     |
 |                                                        |                                                                                     |
 |                                                        |                                                                                     |
+
+## Проверить установлен ли Docker
+
+```shell
+docker -v
+docker compose version
+```
+
+
 
 
 ---

@@ -37,5 +37,5 @@ git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch *my-f
 
 ## Ссылки
 
-[^1]: [[Понятие Git]]
+[^1]: [[Git]]
 [^2]:
