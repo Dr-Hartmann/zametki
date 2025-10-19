@@ -3,7 +3,7 @@
 ## Установить принудительно
 
 ```shell
-winget install Python.Python.3.12 --scope user --force
+winget install Python.Python.3.13 --scope user --force
 ```
 
 ## Основные команды Python

@@ -38,7 +38,7 @@ docker compose version
 ```
 
 
-
+docker buildx build -t myapp:prod -f Dockerfile --dockerignore .dockerignore .
 
 ---
 ## Ссылки
