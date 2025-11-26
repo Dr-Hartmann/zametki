@@ -4,6 +4,7 @@
 
 псевдонимы
 
+`dism /online /export-driver /destination:C:\Drivers`
 ## Ссылки
 
 [^1]: [[CMD]]
