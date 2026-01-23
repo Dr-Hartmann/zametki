@@ -17,4 +17,4 @@ iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://get.activated.win |
 ## Источники
 
 [^1]: [Windows commands | Microsoft Learn](https://learn.microsoft.com/ru-ru/windows-server/administration/windows-commands/windows-commands)
-[^2]: [[Понятие терминала]]
+[^2]: [[Терминал]]
