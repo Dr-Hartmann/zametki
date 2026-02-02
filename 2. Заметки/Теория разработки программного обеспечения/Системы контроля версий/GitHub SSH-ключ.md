@@ -45,4 +45,4 @@ ssh -T git@github.com
 ## Источники
 
 [^1]: [[GitHub]]
-[^2]:
+[^2]: [[Git]]
