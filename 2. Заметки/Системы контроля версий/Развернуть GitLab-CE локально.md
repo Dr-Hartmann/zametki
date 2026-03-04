@@ -38,4 +38,13 @@ volumes:
 ```shell
 docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 ```
-6. 
+6. Создать удалённый репозиторий
+7. `git init` локального проекта
+8. `git branch -M main`
+9. `git remote add origin <http://localhost:8929/root/cicdexample>`
+10. `git push -u origin main`
+
+
+При необходимости можно достать свой [[SSH-ключ|SSH-ключ]] и вписать в профиль.
+
+Регистрация раннера
