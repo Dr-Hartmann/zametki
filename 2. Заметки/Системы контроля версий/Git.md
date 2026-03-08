@@ -18,6 +18,16 @@
 - tree (дерево, папка);
 - blob (файл).
 
+## Создать репозиторий
+
+1. `git init`
+2. `git add .`
+3. `git commit -m "init"`
+4. `git remote add origin <url>`
+5. `git push --set-up-stream origin`
+
+Или просто клонировать из хостинга.
+
 ## Базовые команды
 
 | `git init`                    | Создаёт Git-репозиторий из текущей директории                                      |
@@ -93,6 +103,14 @@
 4. переподключиться к удалённому репозиторию: `git add origin https://github.com/Dr-Hartmann/examples.git`
 5. запушить с переписью: `git push origin -f --all`
 
-## Ссылки
+## Добавление зеркала для push
+
+1. `git remote -v`
+2. `git remote remove origin`
+3. `git remote add origin <основной URL>`
+4. `git remote set-url --add --push origin <URL зеркала>`
+5. `git remote set-url --add --push origin <основной URL>`
+
+## Источники
 
 [^1]: https://www.toptal.com/developers/gitignore/
