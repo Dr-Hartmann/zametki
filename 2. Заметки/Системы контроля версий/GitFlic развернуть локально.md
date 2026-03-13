@@ -1,14 +1,10 @@
 # GitFlic развернуть локально
 
-Установить [[Docker]]
+## Docker compose
 
-1. Создать том для хранения сертификатов
+1. Установить [[Docker]]
 
-```shell
-docker volume create gitflic_cert
-```
-
-1. Создайте сертификат для ssh сервера и ключевую пару RSA ключей
+2. Создайте сертификат для ssh сервера и ключевую пару RSA ключей
 
 ```shell
 # Генерируем SSH-ключ сервера
@@ -20,21 +16,31 @@ openssl genpkey -algorithm RSA -out ./private_key.pem -pkeyopt rsa_keygen_bits:2
 openssl rsa -pubout -in private_key.pem -out ./public_key.pem
 ```
 
-
-
-3. ...
+3. Копируем файлы во внутреннюю папку тома через временный контейнер-посредник
 
 ```shell
-# Копируем файлы во внутреннюю папку тома через временный контейнер-посредник
-docker run --rm -v gitflic_cert:/data -v "${PWD}:/host" alpine sh -c "cp /host/private_key.pem /host/public_key.pem /host/key.pem /data/"
+MSYS_NO_PATHCONV=1 docker run --rm -v gitflic_cert:/gitflic_cert -v "$(pwd):/_data" alpine:3.22 cp /_data/key.pem /_data/private_key.pem /_data/public_key.pem /gitflic_cert/
 ```
 
-```bash
-docker run --rm -v gitflic_cert:/data -v "D:\gitflic-server_onpremise_4.8.0\docker:/host" alpine sh -c "ls -la /host && cp /host/*.pem /data/"
-```
+4. `docker compose up -d`
+5. Вход по 
+- Почта: `adminuser@admin.local`
+- Пароль: `qwerty123`
 
-4. ...
+## Для подключения с другого устройства.
 
-```shell
-docker run --rm -v gitflic_cert:/data alpine ls -l /data
-```
+Для начала удостовериться, что сеть безопасна, а в настройках этой сети стоит параметр Частная. Если это не сработало, необходимо:
+
+1. Отключить брандмауэр (не безопасно)
+2. Создать правило "Для входящих подключений" -- "Для порта" -- "TCP" -- "8088, 2255" -- "Разрешить подключение" -- "Частный профиль"
+
+- Узнать IP-адрес хост-машины: `ipconfig`
+- Перейти по этому адресу.
+
+## Запушить в репозиторий
+
+Создать своего пользователя или от админа (не рекомендуется).
+
+1. `git remote remove origin`
+2. `git remote add origin http://<ip-адрес-хоста>:8088/path/to/<repo>.git` ИЛИ `ssh://git@<ip-адрес-хоста>:2255/path/to/<repo>.git`
+3. `git push -u origin main` ИЛИ `git push --set-upstream origin main`

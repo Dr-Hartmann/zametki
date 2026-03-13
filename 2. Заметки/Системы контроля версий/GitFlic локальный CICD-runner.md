@@ -1,6 +1,6 @@
 # GitFlic локальный CICD
 
-1. Скачать официальные `compose.yaml` для `gitflic-server` и `gitflic-runner`.
+1. [[GitFlic развернуть локально]] через официальные `compose.yaml` для `gitflic-server` и `gitflic-runner` 
 2. В них установить жёсткие одинаковые версии сборок.
 3. В .env поменять адреса, если нужно.
 4. В настройках Docker Engine:
@@ -28,4 +28,4 @@ PRIVILEGED: true
 ```
 
 
-[[GitFlic развернуть локально]]
+

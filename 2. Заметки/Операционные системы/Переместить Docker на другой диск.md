@@ -36,7 +36,6 @@ wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar 
 wsl --export Ubuntu ubuntu.tarwsl --unregister Ubuntuwsl --import Ubuntu D:\wslStore\Ubuntu\ ubuntu.tar --version 2
 ```
 
-
 ## Источники
 
 [^1]: [[Docker]] 
