@@ -36,6 +36,3 @@ docker run -d -p 8080:8080 docker/welcome-to-docker
 docker -v
 docker compose version
 ```
-
-
-
