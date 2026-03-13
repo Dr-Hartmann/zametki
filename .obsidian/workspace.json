@@ -11,10 +11,14 @@
             "id": "57b86285ba892513",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2. Заметки/Системы контроля версий/Добавление зеркала для push.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "Добавление зеркала для push"
             }
           }
         ]
@@ -168,7 +172,7 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "ce3f2132430a55c2",
+  "active": "57b86285ba892513",
   "lastOpenFiles": [
     "2. Заметки/ЧГУ/Приложение.md",
     "2. Заметки/ЧГУ/СиАОД.md",
