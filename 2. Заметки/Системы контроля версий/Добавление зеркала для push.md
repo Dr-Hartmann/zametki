@@ -7,6 +7,4 @@
 5. `git remote set-url --add --push origin <основной URL>`
 6. `git push --set-upstream origin main`
 
-## Источники
-
-[^1]: 
+[[Git]]

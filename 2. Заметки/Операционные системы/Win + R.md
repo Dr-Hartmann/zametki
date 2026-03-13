@@ -13,10 +13,3 @@ lusrmgr.msc
 gpedit.msc
 powershell
 main.cpl
-
-
-## Ссылки
-
-[^1]: [[CMD]]
-[^2]: ссылка
-[^3]: ссылка
