@@ -1,15 +1,18 @@
-appwiz.cpl
-control
-cmd
-services.msc
-sysdm.cpl
-shell:Appsfolder
-devmgmt.msc
-diskmgmt.msc
-regedit
-optionalfeatures
-explorer
-lusrmgr.msc
-gpedit.msc
-powershell
-main.cpl
+# Win + R
+
+- `appwiz.cpl` — открытие окна «Программы и компоненты» для управления установленным ПО;
+- `control` — запуск классической Панели управления Windows;
+- `cmd` — запуск командной строки Windows;
+- `services.msc` — управление системными службами;
+- `sysdm.cpl` — открытие свойств системы (имя, оборудование, быстродействие);
+- `shell:Appsfolder` — открытие папки со всеми установленными приложениями;
+- `devmgmt.msc` — запуск Диспетчера устройств;
+- `diskmgmt.msc` — открытие консоли Управления дисками;
+- `regedit` — запуск Редактора реестра;
+- `optionalfeatures` — управление включением и отключением компонентов Windows;
+- `explorer` — запуск Проводника Windows;
+- `lusrmgr.msc` — управление локальными пользователями и группами;
+- `gpedit.msc` — запуск редактора локальной групповой политики;
+- `powershell` — запуск оболочки сценариев PowerShell;
+- `main.cpl` — открытие настроек мыши;
+- ...

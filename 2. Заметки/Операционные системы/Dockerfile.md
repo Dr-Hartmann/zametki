@@ -38,7 +38,3 @@ CMD ["tree", "/app"]
 ```
 
 docker buildx build -t myapp:prod -f Dockerfile --dockerignore .dockerignore .
-
-## Источники
-
-[^1]: 
