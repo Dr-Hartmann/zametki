@@ -7,5 +7,10 @@
     "landscape": false,
     "margin": "1",
     "downscalePercent": 73
-  }
+  },
+  "newLinkFormat": "relative",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "1. Треееееееееееш",
+  "attachmentFolderPath": "1. Треееееееееееш",
+  "useMarkdownLinks": true
 }
