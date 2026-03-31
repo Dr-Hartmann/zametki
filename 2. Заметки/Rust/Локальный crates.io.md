@@ -10,14 +10,35 @@ cd crates.io
 
 3. Переместить файл `Cargo.toml` в целевую папку (при сохранении зависимостей все файлы будут там же, где и `Cargo.toml` с ними).
 
+```rust
+// корневой файл Cargo.toml
+[workspace]
+members = ["crates.io"]
+resolver = "2"
+
+// Cargo.toml в подпапке
+[package]
+name = "local-crates-io"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde = "1.0.228"
+serde_json = "1.0.149"
+tokio = { version = "1.50.0", features = ["full"] }
+uuid = "1.23.0"
+// и т.д.
+```
+
+4. Установить и использовать утилиту для сбора всех зависимостей проекта в локальную папку
 ```sh
-cargo install cargo-local-registry # утилита для сборки всех зависимостей проекта в локальную папку
+cargo install cargo-local-registry
 cargo local-registry --sync ./registry # упаковать зависимости в файлы `.crate`
 git add . && git commit -m "new pack"
 git push
 ```
 
-4. В своём проекте создать `.config/config.toml`
+5. В своём проекте создать `.config/config.toml`
 
 ```sh
 [source.crates-io]
@@ -27,13 +48,13 @@ replace-with = "gitflic-registry"
 local-registry = "crates.io/crates.io" # или свой путь
 ```
 
-5. В папке проекта открыть терминал и склонировать репозиторий с зависимостями как подмодуль
+6. В папке проекта открыть терминал и склонировать репозиторий с зависимостями как подмодуль
 
 ```sh
 git submodule add http://<adress>:<port>/path/to/project.git cratesio
 ```
 
-6. Сборка проекта: 
+7. Сборка проекта: 
 
 ```sh
 cargo run # может потребоваться --offline
