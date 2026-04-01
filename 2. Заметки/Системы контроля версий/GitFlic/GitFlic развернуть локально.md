@@ -5,7 +5,7 @@
 1. Установить [Docker](Docker)
 2. Создайте сертификат для ssh сервера и ключевую пару RSA ключей
 
-```shell
+```sh
 # Генерируем SSH-ключ сервера
 ssh-keygen -t ed25519 -N "" -q -f ./key.pem
 
@@ -15,7 +15,7 @@ openssl genpkey -algorithm RSA -out ./private_key.pem -pkeyopt rsa_keygen_bits:2
 openssl rsa -pubout -in private_key.pem -out ./public_key.pem
 ```
 
-3. Копируем файлы во внутреннюю папку тома через временный контейнер-посредник
+3. Копируем файлы во внутреннюю папку тома через временный контейнер-посредник (нужен Linux или Git Bash)
 
 ```shell
 MSYS_NO_PATHCONV=1 docker run --rm -v gitflic_cert:/gitflic_cert -v "$(pwd):/_data" alpine:3.22 cp /_data/key.pem /_data/private_key.pem /_data/public_key.pem /gitflic_cert/
@@ -27,9 +27,10 @@ MSYS_NO_PATHCONV=1 docker run --rm -v gitflic_cert:/gitflic_cert -v "$(pwd):/_da
 
 Если хост - отдельный ПК, то в маршрутизаторе необходимо установить статический IP-адрес для MAC-адреса хоста, желательно из диапазона, который не закреплён за DHCP, если не сказано иначе:
 
-```shell
-getmac /v  # узнать MAC-адрес (физический) хост-машины 
-ipconfig /release # удалить IP-адрес с хоста
+```sh
+getmac /v  # узнать MAC-адрес (физический) хост-машины
+## отключить DHCP для хост-машины
+ipconfig /release # удалить IP-адрес с хост-машины
 ipconfig /renew # запросить новый IP-адрес
 ```
 
@@ -42,9 +43,13 @@ ipconfig /renew # запросить новый IP-адрес
 
 Создать своего пользователя или от админа (не рекомендуется).
 
-1. `git remote remove origin`
-2. `git remote add origin http://<ip-адрес-хоста>:8080/path/to/<repo>.git` ИЛИ `ssh://git@<ip-адрес-хоста>:2255/path/to/<repo>.git`
-3. `git push -u origin main` ИЛИ `git push --set-upstream origin main`
+```sh
+git remote remove origin
+git remote add origin http://<ip-адрес-хоста>:8080/path/to/<repo>.git
+# ssh://git@<ip-адрес-хоста>:2255/path/to/<repo>.git
+git push -u origin main
+# git push --set-upstream origin main
+```
 
 ## Если входишь как админ
 

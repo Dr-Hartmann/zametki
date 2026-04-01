@@ -14,7 +14,6 @@ cd crates.io
 // корневой файл Cargo.toml
 [workspace]
 members = ["crates.io"]
-resolver = "2"
 
 // Cargo.toml в подпапке
 [package]
@@ -51,7 +50,9 @@ local-registry = "crates.io/crates.io" # или свой путь
 6. В папке проекта открыть терминал и склонировать репозиторий с зависимостями как подмодуль
 
 ```sh
-git submodule add http://<adress>:<port>/path/to/project.git cratesio
+git submodule add http://<adress>:<port>/path/to/project.git crates.io
+# git submodule add http://localhost:18080/project/adminuser/local-crates-io.git crates.io
+git submodule update --init --recursive --depth 1
 ```
 
 7. Сборка проекта: 
