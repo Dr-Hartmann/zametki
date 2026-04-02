@@ -51,7 +51,7 @@ local-registry = "crates.io/crates.io" # или свой путь
 
 ```sh
 git submodule add http://<adress>:<port>/path/to/project.git crates.io
-# git submodule add http://localhost:18080/project/adminuser/local-crates-io.git crates.io
+# git submodule add git@github.com:DiplomCHSU2026/local-crates-io.git crates.io
 git submodule update --init --recursive --depth 1
 ```
 
