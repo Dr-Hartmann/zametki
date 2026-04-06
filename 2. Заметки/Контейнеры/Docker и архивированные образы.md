@@ -2,16 +2,16 @@
 
 ## Создать архив образа
 
-```shell
-...
+```sh
+docker save -o postgres.tar postgres:18-alpine postgres:16-alpine
 ```
 
 ## Загрузить в Docker локальный архивированный образ
 
-```shell
-docker load -i <имя>.tar
+```sh
+docker load -i postgres.tar
 ```
 
 ## Источники
 
-[^1]: 
+[^1]: https://docs.docker.com/reference/cli/docker/image/save/

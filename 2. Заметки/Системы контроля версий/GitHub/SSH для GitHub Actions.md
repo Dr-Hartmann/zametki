@@ -1,4 +1,4 @@
-# SSG для GitHub Actions
+# SSH для GitHub Actions
 
 1. Чтобы сгенерировать [[SSH-ключ]] специально для GitHub Actions, используйте следующую команду в терминале (на Linux, macOS или в Git Bash на Windows):
 
