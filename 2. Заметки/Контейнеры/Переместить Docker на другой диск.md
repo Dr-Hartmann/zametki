@@ -38,5 +38,4 @@ wsl --export Ubuntu ubuntu.tarwsl --unregister Ubuntuwsl --import Ubuntu D:\wslS
 
 ## Источники
 
-[^1]: [[Docker]] 
-[^2]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
+[^1]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)

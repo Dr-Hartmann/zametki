@@ -101,5 +101,3 @@ for i in range(len(pred)):
 ## Источники
 
 [^1]: [Обучение многослойного персептрона операции XOR | BAYRELL Блог](https://blog.bayrell.org/ru/iskusstvennyj-intellekt/411-obuchenie-mnogoslojnogo-perseptrona-operaczii-xor.html)
-[^2]: 
-[^3]:
