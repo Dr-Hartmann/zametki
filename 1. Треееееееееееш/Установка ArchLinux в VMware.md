@@ -1,51 +1,47 @@
-# Установка ArchLinuxв VMware
+# Установка ArchLinux в VMware
 
-- скачать ISO: https://archlinux.org/download/
-- создать новую виртуальную машину в VMware:
-	- Typical
-	- указать ISO
-	- Linux, Other Linux 5.x or later kernel 64-bit
-	- ввести имя виртуальной машины
-	- Customize Hardware
-		- ОЗУ лучше 4 ГБ
-		- Processors минимум 2 ядра
-		- Network Adapter в режиме NAT (Сетевой мост)
-- выбрать "Arch Linux install medium (x86_64, UEFI)"
-- нужно убедиться, что установка идёт в режиме UEFI:
+## Подготовка виртуальной машины
+
+- **Скачать ISO**: archlinux.org/download
+- **Создать VM в VMware** (режим _Typical_):
+    - Указать скачанный ISO.
+    - Гостевая ОС: `Linux -> Other Linux 5.x or later kernel 64-bit` (или Linux 6.x, если доступно).
+    - Настройка железа (_Customize Hardware_): **ОЗУ** \(\ge \) 4 ГБ, **CPU** \(\ge \) 2 ядра.
+    - Сетевой адаптер: **NAT** (наиболее стабилен для VM, мост — по желанию).
+- **Включение UEFI (Важно)**: До запуска машины зайти в `VM -> Settings -> Options -> Advanced` и переключить Firmware на **UEFI**.
+
+## Предварительная настройка (в Live-режиме)
+
+### 1. Проверка режима загрузки (должен быть UEFI)
 
 ```sh
-cat /sys/firmware/efi/fw_platform_size
-ls /sys/firmware/efi/efivars
+cat /sys/firmware/efi/fw_platform_size   # Выведет 64
+ls /sys/firmware/efi/efivars             # выведет #TODO
 ```
 
-если не работает, то нужно выключить виртуальную машину и в настойках "Advanced" (Расширенные) установить Прошивку->UEFI
-
-- проверить соединение с Интернетом
+### 2. Сеть и время
 
 ```sh
 ping -c 3 ya.ru
+timedatectl set-ntp true
 ip link
 ```
 
-- текущий шрифт задаётся сокращенной командой:
+### 3. Увеличение шрифта консоли (опционально)
 
 ```sh
 setfont            # базовый шрифт
 setfont ter-v18b   # базовый, но побольше
 ```
 
-- установить системное время (важно):
+## Настройка Pacman
 
 ```sh
-timedatectl
-timedatectl set-ntp true
-```
+nano /etc/pacman.conf
 
-- проверить диски:
-
-```sh
-lsblk       # список дисков
-fdisk -l    # список с подробностями
+Color                   # включает цветной вывод в терминале
+CheckSpace              # проверяет наличие места на диске перед установкой пакетов
+ParallelDownloads = 10  # позволяет загружать пакеты одновременно
 ```
 
 ## Автоустановка
@@ -54,203 +50,154 @@ fdisk -l    # список с подробностями
 archinstall
 ```
 
-## Настройка pacman
-
-```sh
-nano /etc/pacman.conf
-
-#UseSyslog              # отправляет логи pacman в системный журнал (отключено)
-Color                   # включает цветной вывод в терминале
-#NoProgressBar          # отключает отображение прогресс-бара при загрузке пакетов (отключено — прогресс-бар отображается)
-CheckSpace              # проверяет наличие достаточного места на диске перед установкой пакетов
-#VerbosePkgLists        # выводит подробный список пакетов при операциях (отключено — используется краткий вывод)
-ParallelDownloads = 10  # позволяет загружать до 10 пакетов одновременно для ускорения установки
-```
 
 ## Ручное управление разделами
 
-- нарезать диски на разделы:
+### 1. Настройка разделов диска
 
 ```sh
-cfdisk /dev/sda   # выбрать GPT для всех новых систем и UEFI, MBR для старых устройств и в режиме BIOS
+cfdisk /dev/sda   # выбрать GPT для всех новых систем и UEFI
+# MBR для старых устройств и в режиме BIOS
 ```
 
-- sda1 (/boot)
-	- 1G
-	- EFI System
-- sda2 (/, root)
-	- 15-20G
-	- Linux x86-64
-- sda3 (/swap, раздел файлов подкачки)
-	- 4G
-	- Linux Swap
-- sda4 (/home)
-	- всё остальное
-	- Linux Home
+Схема разметки:
 
-- после определения разделов: Write->Quit
-- проверить диски:
+1. `/dev/sda1` — 1 GB — тип `EFI System`
+2. `/dev/sda2` — 20 GB — тип `Linux root (x86-64)`
+3. `/dev/sda3` — 4 GB — тип `Linux swap`
+4. `/dev/sda4` — Всё оставшееся место — тип `Linux home`
+
+После определения разделов: Write -> Quit.
 
 ```sh
 lsblk       # список дисков
 fdisk -l    # список с подробностями
 ```
 
-- форматирование:
+### 2. Форматирование и монтирование
 
 ```sh
+# форматирование
 mkfs.fat -F32 /dev/sda1   # /boot при условии, что не существует
 mkfs.ext4 /dev/sda2       # /
 mkswap /dev/sda3          # /swap 
 mkfs.ext4 /dev/sda4       # /home
-```
 
-- монтирование:
-
-```sh
+# монтирование
 mount /dev/sda2 /mnt                # монтирование /
 mount --mkdir /dev/sda1 /mnt/boot   # /boot
 mount --mkdir /dev/sda4 /mnt/home   # /home
 swapon /dev/sda3                    # /swap
+
+# проверить диски
+lsblk      # список дисков
+fdisk -l   # список с подробностями
 ```
 
-- проверить диски:
+### 3. Установка базовой системы и пакетов
 
 ```sh
-lsblk       # список дисков
-fdisk -l    # список с подробностями
+pacstrap -K /mnt base base-devel linux linux-firmware linux-headers nano vim networkmanager sudo configuration
 ```
 
-- скачивание пакетов
-
-```sh
-pacstrap -K /mnt base linux linux-firmware nano vim
-###
-pacstrap -i /mnt base linux linux-firmware nano vim
-###
-pacstrap /mnt base base-devel linux linux-firmware linux-headers sudo nano networkmanager efibootmgr
-```
-
-- настройка окружения
+### 4. Настройка системы (Chroot)
 
 ```sh
 genfstab -U /mnt >> /mnt/etc/fstab
 arch-chroot /mnt
 ```
 
-- настройка времени
+### 5. Часовой пояс и локализация
 
 ```sh
 ln -sf /usr/share/zoneinfo/Europe/Moscow /etc/localtime
 hwclock --systohc --utc
-```
 
-- настройка локали
-
-```sh
-nano /etc/locale.gen
-# раскомменитировать "en_US.UTF-8 UTF-8" и "ru_RU.UTF-8 UTF-8"
+nano /etc/locale.gen # раскомменитировать "en_US.UTF-8 UTF-8" и "ru_RU.UTF-8 UTF-8"
 # Ctrl+O, Enter, Ctrl+X
 locale-gen
 echo "LANG=en_US.UTF-8" > /etc/locale.conf
 ```
 
-- настройка хоста и адреса
+### 6. Сеть и Хостнейм
 
 ```sh
-echo arch-hand-test > /etc/hostname
+echo arch-vm > /etc/hostname
 nano /etc/hosts
+
 # 127.0.0.1 localhost
 # ::1 localhost
-# 127.0.1.1 arch-hand-test.localdomain arch-hand-test
-```
+# 127.0.1.1 arch-vm.localdomain arch-vm
 
-- настройка сети
-
-```sh
-pacman -S networkmanager
+# автозапуск сети
 systemctl enable NetworkManager 
 ```
 
-- настройка пользователя
+### 7. Создание пользователей и паролей
 
 ```sh
-passwd
-# 12345
+# Пароль суперпользователя (root)
+passwd   # 12345
+
+# Создание обычного пользователя (например, user)
+useradd -m -g users -G wheel -s /bin/bash user
+passwd user
 ```
 
-- настройка загрузчика
+### 8. Настройка sudo
+
+```sh
+#TODO
+EDITOR=nano visudo
+%wheel ALL=(ALL:ALL) ALL
+```
+
+### 9. Установка загрузчика
 
 ```sh
 pacman -S grub efibootmgr
-
-mkdir /boot/efi
-mount /dev/sda1 /boot/efi
-lsblk                                  # для проверки всё ли норм смонтировано 
-
-grub-install --target=x86_64-efi --bootloader-id=GRUB --efi-directory=/boot/efi --removable
+grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB --removable
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
-- завершение
+### 10. Установка графической оболочки
+
+```sh
+pacman -S xorg-server xorg-apps xf86-video-vmware
+
+pacman -S nvidia nvidia-utils   # драйверы NVIDIA
+pacman -S xf86-video-ati        # драйверы AMD/ATI
+pacman -S xf86-video-intel      # драйверы Intel
+
+# GNOME
+pacman -S gnome gdm
+systemctl enable gdm  
+
+# KDE
+pacman -S plasma sddm kde-applications
+systemctl enable sddm  
+```
+
+### 11. Звук, Программы и VMware Tools
+
+Чтобы внутри виртуальной машины работал общий буфер обмена с хостом, корректно менялось разрешение экрана и работал Drag&Drop, необходимо установить гостевые утилиты.
+
+```sh
+pacman -S pipewire pipewire-pulse pipewire-alsa pipewire-jack wireplumber
+pacman -S git wget firefox telegram obsidian ...
+
+pacman -S open-vm-tools gtk3
+systemctl enable vmtoolsd
+systemctl enable vmblock-fuse
+```
+
+## Завершение установки
 
 ```sh
 exit
 umount -R /mnt
 reboot
 ```
-
-## Настройка sudo
-
-```sh
-#TODO
-```
-
-## Установка графической оболочки
-
-
-```sh
-pacman -S xorg-server xorg-apps
-pacman -S nvidia nvidia-utils   # драйверы NVIDIA
-pacman -S xf86-video-ati        # драйверы AMD/ATI
-pacman -S xf86-video-intel      # драйверы Intel
-
-# GNOME
-pacman -S gnome gdm ttf-dejavu gnome-extra
-sudo systemctl enable gdm  
-reboot
-
-# KDE
-pacman -S plasma sddm sddm-kcm kde-applications
-systemctl enable sddm  
-reboot
-```
-
-## Установка звука
-
-```sh
-pacman -S pulseaudio
-```
-
-## Установка базовых программ
-
-```sh
-pacman -S git wget firefox telegram obsidian
-```
-
-## Установка VMware Tools
-
-Чтобы внутри виртуальной машины работал общий буфер обмена с хостом, корректно менялось разрешение экрана и работал Drag&Drop, необходимо установить гостевые утилиты.
-
-```sh
-sudo pacman -S open-vm-tools xf86-video-vmware
-sudo systemctl enable vmtoolsd
-sudo systemctl start vmtoolsd
-sudo systemctl enable vmblock-fuse
-sudo systemctl start vmblock-fuse
-```
-
-Перезагрузите виртуальную машину. Теперь окно системы будет автоматически масштабироваться при изменении размеров окна VMware.
 
 ## Источники
 
