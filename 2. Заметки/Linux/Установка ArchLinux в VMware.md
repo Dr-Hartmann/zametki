@@ -189,9 +189,14 @@ pacman -S --noconfirm plasma sddm kde-system-meta && systemctl enable sddm
 # sudo systemctl stop gdm && sudo systemctl disable gdm
 # sudo systemctl stop sddm && sudo systemctl disable sddm
 
+# sudo pacman -Rns gnome gdm
 # sudo pacman -Rns plasma sddm kde-system-meta konsole
 
 # sudo + скаичвание другого окружения ...
+
+# sudo systemctl enable gdm
+# sudo systemctl enable sddm
+
 # reboot
 ```
 
