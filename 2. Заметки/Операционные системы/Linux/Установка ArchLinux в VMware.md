@@ -169,47 +169,6 @@ EDITOR=nano visudo
 pacman -Syu --noconfirm konsole grub efibootmgr && grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB --removable && grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
-### 10. Установка графической оболочки
-
-```sh
-pacman -S --noconfirm xorg-server xorg-apps
-
-pacman -S nvidia nvidia-utils   # драйверы NVIDIA
-pacman -S xf86-video-ati        # драйверы AMD/ATI
-pacman -S xf86-video-intel      # драйверы Intel
-
-# GNOME
-pacman -S --noconfirm gnome gdm && systemctl enable gdm
-
-# KDE
-pacman -S --noconfirm plasma sddm kde-system-meta && systemctl enable sddm
-
-# Ctrl + Alt + F3
-
-# sudo systemctl stop gdm && sudo systemctl disable gdm
-# sudo systemctl stop sddm && sudo systemctl disable sddm
-
-# sudo pacman -Rns gnome gdm
-# sudo pacman -Rns plasma sddm kde-system-meta konsole
-
-# sudo + скаичвание другого окружения ...
-
-# sudo systemctl enable gdm
-# sudo systemctl enable sddm
-
-# reboot
-```
-
-### 11. Звук, Программы и VMware Tools
-
-Чтобы внутри виртуальной машины работал общий буфер обмена с хостом, корректно менялось разрешение экрана и работал Drag&Drop, необходимо установить гостевые утилиты.
-
-```sh
-pacman -S --noconfirm pipewire pipewire-pulse pipewire-alsa wireplumber
-pacman -S --noconfirm git wget firefox telegram obsidian steam...
-pacman -S --noconfirm open-vm-tools gtk3 && systemctl enable vmtoolsd
-```
-
 ## Завершение установки
 
 ```sh
