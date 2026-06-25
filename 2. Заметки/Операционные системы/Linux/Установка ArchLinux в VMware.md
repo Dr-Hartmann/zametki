@@ -54,6 +54,8 @@ Include = /etc/pacman.d/mirrorlist
 archinstall
 ```
 
+#TODO
+
 ## Ручное управление разделами
 
 ### 1. Настройка разделов диска
@@ -174,7 +176,8 @@ pacman -Syu --noconfirm konsole grub efibootmgr && grub-install --target=x86_64-
 ```sh
 exit
 umount -R /mnt
-reboot
+shutdown now
+# reboot
 ```
 
 ## Источники

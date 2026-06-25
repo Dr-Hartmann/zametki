@@ -3,7 +3,7 @@
 - Проверить совпадает ли имя пользователя и почта на ПК и в профиле:
 
 ```bash
-git config --global user.namegit
+git config --global user.name
 git config --global user.email
 ```
 
