@@ -21,4 +21,8 @@ cat ~/.ssh/github_deploy_key
 cat ~/.ssh/github_deploy_key.pub
 ```
 
-Добавьте эту строку в файл `~/.ssh/authorized_keys` на вашем **сервере**.
+Добавьте эту строку в файл `~/.ssh/authorized_keys` на вашем сервере.
+
+## Источники
+
+[^1]: [Git](Git.md)

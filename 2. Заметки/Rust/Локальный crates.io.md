@@ -70,5 +70,11 @@ git submodule update --init --recursive --remote --depth 10
 - Сборка своего проекта:
 
 ```sh
-cargo run # может потребоваться --offline
+# может потребоваться --offline
+cargo run
 ```
+
+## Источники
+
+[^1]: [Rust](Rust.md)
+[^2]: [Git](../Системы%20контроля%20версий/Git.md)

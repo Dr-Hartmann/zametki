@@ -26,3 +26,7 @@ NAME: "my-runner"
 DIDENABLE: true
 PRIVILEGED: true
 ```
+
+## Источники
+
+[^1]: [Git](Git.md)

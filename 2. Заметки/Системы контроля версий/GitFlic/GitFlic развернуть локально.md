@@ -55,3 +55,7 @@ git push -u origin main
 
 - Почта: `adminuser@admin.local`
 - Пароль: `qwerty123`
+
+## Источники
+
+[^1]: [Git](Git.md)

@@ -14,4 +14,5 @@ docker load -i postgres.tar
 
 ## Источники
 
-[^1]: https://docs.docker.com/reference/cli/docker/image/save/
+[^1]: [Docker](Docker.md)
+[^2]: https://docs.docker.com/reference/cli/docker/image/save/

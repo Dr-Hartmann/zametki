@@ -1,5 +1,7 @@
 # Установка Rust
 
+## Windows
+
 C++ v14
 
 ## Удаление
@@ -8,6 +10,9 @@ C++ v14
 rustup self uninstall
 ```
 
+## Archlinux
+
+
 ## Источники
 
-[^1]: 
+[^1]: [Rust](Rust.md)

@@ -6,3 +6,7 @@
     "https://dockerhub.timeweb.cloud"
 ],
 ```
+
+## Источники
+
+[^1]: [Docker](Docker.md)

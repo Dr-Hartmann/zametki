@@ -42,4 +42,6 @@ clip < ~/.ssh/id_ed25519.pub
 ssh -T git@github.com
 ```
 
-[[Git]]
+## Источники
+
+[^1]: [Git](Git.md)

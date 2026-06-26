@@ -36,6 +36,7 @@ wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar 
 wsl --export Ubuntu ubuntu.tarwsl --unregister Ubuntuwsl --import Ubuntu D:\wslStore\Ubuntu\ ubuntu.tar --version 2
 ```
 
-## Источники
+## ## Источники
 
-[^1]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
+[^1]: [Docker](Docker.md)
+[^2]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
