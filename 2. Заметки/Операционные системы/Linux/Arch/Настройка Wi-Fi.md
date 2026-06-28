@@ -84,6 +84,56 @@ sudo wpa_cli -i wlan0 status
 sudo wpa_cli -p /run/wpa_supplicant -i wlan0 status
 ```
 
+## Сетевые сертификаты
+
+```sh
+# проверка соединения
+openssl s_client -connect ya.ru:443
+curl -Iv https://ya.ru
+ls -l /etc/ssl/certs/ca-certificates.crt
+
+# проверка установки пакетов
+sudo pacman -Syu --needed ca-certificates p11-kit
+
+head -n 2 /etc/ssl/certs/ca-certificates.crt
+openssl x509 -in /etc/ssl/certs/ca-certificates.crt -text -noout
+
+pacman -Qi ca-certificates | sed -n '1,120p'
+ls -l /etc/ssl/certs/
+curl -V
+
+# в конце верификация 0 ок
+openssl s_client -connect ya.ru:443 -servername ya.ru -showcerts </dev/null
+
+# исправление
+sudo timedatectl set-ntp true
+timedatectl status
+
+# добавление DNS
+echo "nameserver 1.1.1.1" | sudo tee /etc/resolv.conf
+echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf
+
+
+sudo nano /etc/NetworkManager/NetworkManager.conf
+
+# [main]
+# dns=default
+# [global-dns]
+# servers=1.1.1.1;8.8.8.8;
+
+sudo systemctl restart NetworkManager
+
+
+# Обновите хранилище корневых сертификатов
+sudo update-ca-certificates --fresh
+sudo update-ca-trust extract
+sudo trust extract-compat
+# если не сработало и если есть куча сертификатов в папке, можно собрать один
+ls -l /etc/ssl/certs/
+cat /etc/ssl/certs/*.pem | sudo tee /etc/ssl/certs/ca-certificates.crt > /dev/null
+```
+
+
 ## Источники
 
 [^1]: 

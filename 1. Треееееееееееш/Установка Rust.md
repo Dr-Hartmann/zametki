@@ -12,6 +12,15 @@ rustup self uninstall
 
 ## Archlinux
 
+```sh
+...
+```
+
+## Ubuntu
+
+```sh
+...
+```
 
 ## Источники
 
