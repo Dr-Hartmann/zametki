@@ -3,8 +3,6 @@
 ## Ubuntu
 
 ```sh
-# скачать *.AppImage from https://github.com/obsidianmd/obsidian-releases/releases
-
 sudo add-apt-repository universe
 sudo apt update
 sudo apt install libfuse2t64
@@ -27,7 +25,6 @@ Terminal=false
 chmod +x ~/.local/share/applications/obsidian.desktop
 ```
 
-
 ## Источники
 
-[^1]: 
+[^1]: https://github.com/obsidianmd/obsidian-releases/releases

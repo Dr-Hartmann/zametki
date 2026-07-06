@@ -133,7 +133,6 @@ ls -l /etc/ssl/certs/
 cat /etc/ssl/certs/*.pem | sudo tee /etc/ssl/certs/ca-certificates.crt > /dev/null
 ```
 
-
 ## Источники
 
 [^1]: 

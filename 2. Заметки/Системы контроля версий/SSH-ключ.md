@@ -31,8 +31,11 @@ ssh-add ~/.ssh/id_ed25519
 
 - Скопировать публичный ключ:
 
-```bash
+```sh
+# windows
 clip < ~/.ssh/id_ed25519.pub
+# linux
+cat < ~/.ssh/id_ed25519.pub
 ```
 
 - Добавить ключ по пути: **GitHub** → **Settings** → **SSH and GPG keys** → **New SSH key** → вставить скопированный ключ → **Add SSH key**.
