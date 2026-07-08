@@ -113,7 +113,6 @@ timedatectl status
 echo "nameserver 1.1.1.1" | sudo tee /etc/resolv.conf
 echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf
 
-
 sudo nano /etc/NetworkManager/NetworkManager.conf
 
 # [main]
@@ -123,7 +122,6 @@ sudo nano /etc/NetworkManager/NetworkManager.conf
 
 sudo systemctl restart NetworkManager
 
-
 # Обновите хранилище корневых сертификатов
 sudo update-ca-certificates --fresh
 sudo update-ca-trust extract
@@ -132,7 +130,3 @@ sudo trust extract-compat
 ls -l /etc/ssl/certs/
 cat /etc/ssl/certs/*.pem | sudo tee /etc/ssl/certs/ca-certificates.crt > /dev/null
 ```
-
-## Источники
-
-[^1]: 

@@ -2,20 +2,24 @@
 
 ```sh
 # запустить
-sudo systemctl enable cloudflare-warp
-sudo systemctl start cloudflare-warp
-# остановить
-sudo systemctl stop cloudflare-warp
-sudo systemctl disable cloudflare-warp
+# note: добавляет warp-taskbar.service в автозапуск
+sudo systemctl enable warp-svc
+sudo systemctl start warp-svc
+
+# ???
+sudo systemctl disable warp-svc
+sudo systemctl stop warp-svc
 ```
 
-## Arch
+## Установка
+
+### Arch
 
 ```sh
 ...
 ```
 
-## Ubuntu
+### Ubuntu
 
 ```sh
 # tустановка

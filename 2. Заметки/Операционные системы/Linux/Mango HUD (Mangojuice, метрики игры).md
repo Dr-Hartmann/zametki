@@ -1,4 +1,4 @@
-# Mango HUD (метрики игры)
+# Mango HUD (Mangojuice, метрики игры)
 
 Mangojuice
 
@@ -23,10 +23,10 @@ sudo snap connect mangojuice:hardware-observe
 
 ```sh
 sudo apt update
-sudo apt install mangojuice mangojuice
+sudo apt install mangojuice mangohud
 ```
 
 
 ## Источники
 
-[^1]: 
+[^1]: https://flathub.org/en/apps/io.github.radiolamp.mangojuice

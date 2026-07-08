@@ -15,4 +15,4 @@ sudo pacman -S isoimagewriter
 
 ## Источники
 
-[^1]: 
+[^1]: https://apps.kde.org/isoimagewriter/
