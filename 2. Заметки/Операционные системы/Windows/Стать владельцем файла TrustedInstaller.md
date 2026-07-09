@@ -14,4 +14,5 @@ icacls "путь_к_папке" /grant Администраторы:F /t
 
 ## Источники
 
-[^1]: https://remontka.pro/trustedinstaller/
+[^1]: [Windows](Windows.md)
+[^2]: https://remontka.pro/trustedinstaller/

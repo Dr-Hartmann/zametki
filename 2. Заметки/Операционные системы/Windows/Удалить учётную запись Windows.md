@@ -3,12 +3,16 @@
 1. Открыть терминал.
 2. Посмотреть список пользователей:
 
-```shell
+```sh
 net user
 ```
 
 3. Удалить postrgres:
 
-```shell
+```sh
 net user postgres /del
 ```
+
+## Источники
+
+[^1]: [Windows](Windows.md)

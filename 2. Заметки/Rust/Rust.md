@@ -1,5 +1,21 @@
 # Rust
 
+## Установка и удаление
+
+### Windows
+
+```sh
+C++ v14
+#TODO
+```
+
+### Arch
+
+```sh
+...
+```
+
+### Ubuntu
 
 ```sh
 sudo apt update && sudo apt install curl build-essential -y

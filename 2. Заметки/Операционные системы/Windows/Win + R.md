@@ -16,3 +16,7 @@
 - `powershell` — запуск оболочки сценариев PowerShell;
 - `main.cpl` — открытие настроек мыши;
 - ...
+
+## Источники
+
+[^1]: [Windows](Windows.md)

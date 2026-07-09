@@ -1,6 +1,6 @@
 # Удалить EFI раздел
 
-```shell
+```sh
 diskpart
 list disk                   # список накопителей, запомнить номер
 select disk <d>             # выбрать диск <d>
@@ -16,4 +16,4 @@ delete partition override
 
 ## Источники
 
-[^1]: 
+[^1]: [Windows](Windows.md)

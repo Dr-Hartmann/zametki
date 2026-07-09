@@ -11,4 +11,7 @@ curl -LsSf https://astral.sh/uv/0.11.28/install.sh | sh
 
 ## Источники
 
-[^1]: https://docs.astral.sh/uv/getting-started/installation/#installation-methods
+## Источники
+
+[^1]: [Python](Python.md)
+[^2]: https://docs.astral.sh/uv/getting-started/installation/#installation-methods

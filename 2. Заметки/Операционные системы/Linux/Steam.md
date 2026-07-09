@@ -1,6 +1,9 @@
 # Steam
 
 ```sh
+
+#TODO
+
 mesa-2404
 sudo snap install mesa-2404
 sudo pacman -S mesa
@@ -10,7 +13,3 @@ sudo pacman -S mesa
 sudo pacman -S lib32-mesa
 
 ```
-
-## Источники
-
-[^1]: 

@@ -1,4 +1,11 @@
+
+```sh
+...
+```
+
 ## Установить принудительно
+
+### Windows
 
 ```shell
 winget install Python.Python.3.13 --scope user --force --override "PrependPath=1 Include_pip=1"

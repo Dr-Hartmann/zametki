@@ -2,6 +2,10 @@
 
 ```sh
 sudo nano /etc/pacman.conf
+
+###
+#TODO
+###
 ```
 
 ## Источники

@@ -12,4 +12,4 @@ makepkg -si
 
 ## Источники
 
-[^1]: 
+[^1]: https://wiki.archlinux.org/title/Arch_User_Repository

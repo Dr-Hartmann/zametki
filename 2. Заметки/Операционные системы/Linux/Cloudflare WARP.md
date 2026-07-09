@@ -6,9 +6,12 @@
 sudo systemctl enable warp-svc
 sudo systemctl start warp-svc
 
-# ???
-sudo systemctl disable warp-svc
-sudo systemctl stop warp-svc
+# остановить
+systemctl --user list-unit-files | grep -i warp
+systemctl --user list-units | grep -i warp
+
+systemctl --user disable warp-taskbar.service
+systemctl --user stop warp-taskbar.service
 ```
 
 ## Установка
