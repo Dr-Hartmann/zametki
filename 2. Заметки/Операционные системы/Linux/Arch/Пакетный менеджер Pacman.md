@@ -10,4 +10,4 @@ sudo nano /etc/pacman.conf
 
 ## Источники
 
-[^1]: 
+[^1]: ...

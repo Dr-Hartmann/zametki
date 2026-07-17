@@ -6,6 +6,8 @@
 sudo systemctl enable warp-svc
 sudo systemctl start warp-svc
 
+systemctl --user enable warp-taskbar.service
+
 # остановить
 systemctl --user list-unit-files | grep -i warp
 systemctl --user list-units | grep -i warp

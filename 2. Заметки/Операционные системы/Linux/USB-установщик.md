@@ -10,7 +10,7 @@ sudo pacman -S isoimagewriter
 ## Ubuntu
 
 ```sh
-
+...
 ```
 
 ## Источники

@@ -3,9 +3,8 @@
 Mangojuice
 
 ```sh
-# Дает доступ к чтению датчиков системы (CPU/RAM)
+# Дает доступ к чтению датчиков системы (CPU/RAM) и видеокарте (GPU) для вывода статистики
 sudo snap connect mangojuice:system-observe
-# Дает доступ к видеокарте (GPU) для вывода статистики
 sudo snap connect mangojuice:hardware-observe
 ```
 
@@ -23,7 +22,11 @@ sudo snap connect mangojuice:hardware-observe
 
 ```sh
 sudo apt update
-sudo apt install mangojuice mangohud
+snap install mangojuice
+sudo apt install mangohud
+
+# 
+sudo apt remove mangohudctl mangojuice mangohud
 ```
 
 
