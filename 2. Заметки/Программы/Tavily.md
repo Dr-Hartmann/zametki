@@ -18,3 +18,8 @@ curl -X POST https://api.tavily.com/search \
 	-H "Authorization: Bearer $TAVILY_API_KEY" \
 	-d '{"query": "Последние новости из России"}'
 ```
+
+## Источники
+
+[^1]: https://app.tavily.com/home
+[^2]: https://docs.tavily.com/documentation/api-reference/introduction
