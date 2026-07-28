@@ -18,3 +18,13 @@
 | Нормальный | `yy`                  | Скопировать текущую строку                                         |
 | Нормальный | `p`                   | Вставить вырезанный/скопированный текст после курсора              |
 | Нормальный | `u`                   | Отменить последнее действие (Undo)                                 |
+
+```sh
+vim --version | grep clipboard
+
+sudo apt update
+sudo apt install vim-gtk3
+
+vim ~/.vimrc
+set clipboard=unnamedplus
+```

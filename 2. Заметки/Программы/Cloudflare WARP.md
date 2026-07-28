@@ -42,3 +42,4 @@ sudo apt purge cloudflare-warp -y && sudo apt autoremove -y
 ## Источники
 
 [^1]: https://pkg.cloudflareclient.com/
+[^2]: [Zapret](Zapret.md)
