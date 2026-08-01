@@ -12,5 +12,12 @@
   "newFileLocation": "folder",
   "newFileFolderPath": "1. Треееееееееееш",
   "attachmentFolderPath": "1. Треееееееееееш",
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showLineNumber": false,
+  "rightToLeft": false,
+  "showUnsupportedFiles": true
 }
