@@ -1,6 +1,6 @@
 # Tavily
 
-## Windows
+## [Windows](../Операционные%20системы/Windows.md)
 
 ```sh
 curl.exe -X POST https://api.tavily.com/search `
@@ -9,7 +9,7 @@ curl.exe -X POST https://api.tavily.com/search `
 	-d '{\"query\": \"latest AI news\", \"max_results\": 3}'
 ```
 
-## Linux
+## [Linux](../Операционные%20системы/Linux.md)
 
 ```sh
 # без ключа API

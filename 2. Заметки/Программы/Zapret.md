@@ -1,12 +1,12 @@
 # Zapret
 
-## Windows
+## [Windows](../Операционные%20системы/Windows.md)
 
 ```sh
 https://github.com/Flowseal/zapret-discord-youtube
 ```
 
-## Arch/Ubuntu
+## [Linux](../Операционные%20системы/Linux.md)
 
 ```sh
 git clone https://github.com/Sergeydigl3/zapret-discord-youtube-linux.git

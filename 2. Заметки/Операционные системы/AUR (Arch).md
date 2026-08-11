@@ -1,4 +1,4 @@
-# AUR
+# AUR ([Arch](Arch.md))
 
 ```sh
 sudo pacman -S --needed base-devel git

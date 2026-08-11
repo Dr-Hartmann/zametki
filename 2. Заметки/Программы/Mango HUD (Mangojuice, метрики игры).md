@@ -12,13 +12,13 @@ sudo snap connect mangojuice:hardware-observe
 - `Shift_R + F11` — сменить положение на экране.
 - `Shift_L + F4` — перезагрузить файл настроек (применит изменения из MangoJuice прямо во время игры).
 
-## Arch
+## [Arch](../Операционные%20системы/Arch.md)
 
 ```sh
 ...
 ```
 
-## Ubuntu
+## [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt update
@@ -28,7 +28,6 @@ sudo apt install mangohud
 # 
 sudo apt remove mangohudctl mangojuice mangohud
 ```
-
 
 ## Источники
 

@@ -18,13 +18,13 @@ systemctl --user stop warp-taskbar.service
 
 ## Установка
 
-### Arch
+### [Arch](../Операционные%20системы/Arch.md)
 
 ```sh
 ...
 ```
 
-### Ubuntu
+### [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 # tустановка

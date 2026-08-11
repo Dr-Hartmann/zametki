@@ -1,4 +1,4 @@
-# GRUB
+# GRUB в [Linux](../../Linux.md)
 
 ```sh
 sudo nano /etc/default/grub

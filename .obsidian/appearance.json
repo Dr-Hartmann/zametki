@@ -1,5 +1,5 @@
 {
   "theme": "moonstone",
-  "showViewHeader": false,
+  "showViewHeader": true,
   "showRibbon": true
 }

@@ -1,13 +1,19 @@
 # USB-установщик
 
-## Arch
+## [Windows](Windows.md)
+
+```sh
+...
+```
+
+## [Arch](Arch.md)
 
 ```sh
 # KDE
 sudo pacman -S isoimagewriter
 ```
 
-## Ubuntu
+## [Ubuntu](Ubuntu.md)
 
 ```sh
 ...

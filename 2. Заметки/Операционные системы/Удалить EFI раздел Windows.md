@@ -1,4 +1,4 @@
-# Удалить EFI раздел
+# Удалить EFI раздел [Windows](Windows.md)
 
 ```sh
 diskpart
@@ -13,7 +13,3 @@ delete partition override
 
 - AOMEI Partition Assistant Standard
 - 
-
-## Источники
-
-[^1]: [Windows](Windows.md)

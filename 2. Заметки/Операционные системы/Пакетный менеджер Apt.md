@@ -1,11 +1,10 @@
 # Пакетный менеджер Apt
 
-```sh
-sudo apt update
+## [Ubuntu](../../Ubuntu.md)
 
+```sh
+# ???
+sudo apt update
+# ???
 sudo apt upgrade -y
 ```
-
-## Источники
-
-[^1]: ...

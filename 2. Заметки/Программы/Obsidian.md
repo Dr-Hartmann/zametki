@@ -1,6 +1,6 @@
 # Obsidian
 
-## Ubuntu
+## [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo add-apt-repository universe
