@@ -1,4 +1,6 @@
-Вычисление XOR.
+# Пример нейронной сети на Python
+
+## Вычисление XOR
 
 ```python
 import numpy as np

@@ -2,13 +2,13 @@
 
 ## Установка
 
-### Arch
+### [Arch](../Операционные%20системы/Arch.md)
 
 ```sh
 ...
 ```
 
-### Ubuntu
+### [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)
@@ -33,7 +33,8 @@ Signed-By: /etc/apt/keyrings/docker.asc
 EOF
 
 sudo apt update
-...
+
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
 ### Snap
 
@@ -49,10 +50,14 @@ newgrp docker
 # Проверяем права
 docker ps
 
-### Версии
+# Версии
 
 sudo docker compose version
 sudo docker version
+
+# ...
+sudo systemctl status docker
+sudo systemctl start docker
 ```
 
 ## Тестовый контейнер
@@ -84,7 +89,7 @@ sudo systemctl disable docker
 
 # ???
 sudo snap stop --disable docker
-sudo snap start --enable docker\
+sudo snap start --enable docker
 ```
 
 ## Команды
@@ -190,4 +195,5 @@ docker stop $(docker ps -q)
 ## Источники
 
 [^1]: https://docs.docker.com/engine/install/ubuntu/
-[^2]: https://dockerhosting.ru/blog/ustanovka-docker-v-astra-linux/
+[^2]: https://docs.docker.com/desktop/setup/install/linux/ubuntu/
+[^3]: https://dockerhosting.ru/blog/ustanovka-docker-v-astra-linux/

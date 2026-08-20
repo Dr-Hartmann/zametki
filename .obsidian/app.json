@@ -19,5 +19,6 @@
   "foldIndent": true,
   "showLineNumber": false,
   "rightToLeft": false,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "showInlineTitle": false
 }
