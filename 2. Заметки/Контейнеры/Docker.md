@@ -90,6 +90,10 @@ sudo systemctl disable docker
 # ???
 sudo snap stop --disable docker
 sudo snap start --enable docker
+
+# ???
+systemctl status docker
+sudo systemctl disable --now docker.service docker.socket
 ```
 
 ## Команды
