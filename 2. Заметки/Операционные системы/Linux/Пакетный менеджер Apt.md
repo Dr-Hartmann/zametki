@@ -1,6 +1,6 @@
 # Пакетный менеджер Apt
 
-## [Ubuntu](../../Ubuntu.md)
+## [Ubuntu](Ubuntu.md)
 
 ```sh
 # ???

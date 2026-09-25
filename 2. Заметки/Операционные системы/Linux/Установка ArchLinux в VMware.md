@@ -1,4 +1,4 @@
-# Установка [ArchLinux](Arch.md) в VMware
+# Установка [ArchLinux](Linux/Arch.md) в VMware
 
 ## Подготовка виртуальной машины
 

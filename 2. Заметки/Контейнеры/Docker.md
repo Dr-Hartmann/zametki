@@ -2,13 +2,13 @@
 
 ## Установка
 
-### [Arch](../Операционные%20системы/Arch.md)
+### [Arch](../Операционные%20системы/Linux/Arch.md)
 
 ```sh
 ...
 ```
 
-### [Ubuntu](../Операционные%20системы/Ubuntu.md)
+### [Ubuntu](../Операционные%20системы/Linux/Ubuntu.md)
 
 ```sh
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)

@@ -1,4 +1,4 @@
-# Стать владельцем файла TrustedInstaller [Windows](Windows.md)
+# Стать владельцем файла TrustedInstaller в [Windows](Windows/Windows.md)
 
 ```shell
 takeown /f "D:\WindowsApps"
