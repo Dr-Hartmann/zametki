@@ -29,4 +29,4 @@ PRIVILEGED: true
 
 ## Источники
 
-[^1]: [Git](Git.md)
+[^1]: [Git](../Git.md)

@@ -1,17 +1,27 @@
 # Нарезать MKV на части по главам
 
-```sh
-sudo apt install mkvtoolnix mkvtoolnix-gui
+## [Ubuntu](Ubuntu.md)
 
+```sh
+sudo apt install mkvtoolnix
+```
+
+## Нарезать MKV по главам
+
+```sh
 mkvmerge -i "input.mkv"
 mkvmerge -J "input.mkv" | jq '.chapters'
 mkvmerge -o "output.mkv" --split chapters:all "input.mkv"
 mkvmerge -o "output.mkv" --split parts:00:05:30.680-0:08:46.960000 "VTS_03_1.VOB"
-# или
+```
+
+## Если есть VIDEO_TS.IFO и VIDEO_TS.BUP:
+
+```sh
 mkvmerge -o "output.mkv" --split "parts:$(./dvd-times.sh .)" "input.mkv"
 ```
 
-Если есть `VIDEO_TS.IFO` и `VIDEO_TS.BUP`:
+Скрипт  `dvd-times.sh`:
 
 ```sh
 #!/usr/bin/env bash

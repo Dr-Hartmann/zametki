@@ -111,4 +111,4 @@ print(np.round(pred_out))
 ## Источники
 
 [^1]: [Как написать простейшую нейросеть на python, простыми словами о сложном / Хабр](https://habr.com/ru/companies/bothub/articles/948344/)
-[^2]: [[../Pyhton/Python|Python]]
+[^2]: [[../Программирование/Pyhton/Python|Python]]
