@@ -2,12 +2,6 @@
 
 ## Установка
 
-### [Arch](../Операционные%20системы/Linux/Arch.md)
-
-```sh
-...
-```
-
 ### [Ubuntu](../Операционные%20системы/Linux/Ubuntu.md)
 
 ```sh
@@ -196,8 +190,75 @@ docker stop $(docker ps -q)
 - `--tlsverify` — Использовать TLS и проверять удаленный сервер.
 - `-v, --version` — Напечатать информацию о версии и выйти.
 
+## Добавить зеркало
+
+```json
+// в конфиге docker-engine
+"registry-mirrors": [
+    "https://dockerhub.timeweb.cloud"
+],
+```
+
+## Docker и архивированные образы
+
+### Создать архив образа
+
+```sh
+docker save -o postgres.tar postgres:18-alpine postgres:16-alpine
+```
+
+### Загрузить в Docker локальный архивированный образ
+
+```sh
+docker load -i postgres.tar
+```
+
+## Переместить Docker на другой диск
+
+### [Windows](../Операционные%20системы/Windows/Windows.md)
+
+```sh
+# выключаем wsl
+wsl --shutdown
+# экспортируем данные docker-desktop
+wsl --export docker-desktop D:\docker-desktop.tar
+# убираем регистрацию данных docker-desktop
+wsl --unregister docker-desktop
+# импортируем данные docker-desktop в новую директорию
+wsl --import docker-desktop D:\wslStore\ D:\docker-desktop.tar --version 2
+# удалите D:\docker-desktop.tar
+```
+ 
+После этих манипуляций, все ваши истории с DockerDesktop будут располагаться в `D:\wslStore\`.
+
+Но, это не означает, что данные (контейнеры, снимки и прочие) будут тоже находиться там. Для переноса именно данных Docker нужна дополнительная связка команд:
+
+```shell
+# выключаем wsl
+wsl --shutdown
+# экспортируем данные docker-desktop-data
+wsl --export docker-desktop-data D:\docker-desktop-data.tar
+# убираем регистрацию данных docker-desktop-data
+wsl --unregister docker-desktop-data
+# импортируем данные docker-desktop-data в новую директорию
+wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar --version 2
+# удалите D:\docker-desktop-data.tar
+```
+
+И вот только теперь именно под Windows ваш Docker будет храниться все свое барахло именно по пути D:\Programs\Docker\.
+
+### [Ubuntu](../Операционные%20системы/Linux/Ubuntu.md)
+
+Аналогично можно перенести и Ubuntu, и другие истории с wsl/Docker куда вам надо:
+
+```bash
+wsl --export Ubuntu ubuntu.tarwsl --unregister Ubuntuwsl --import Ubuntu D:\wslStore\Ubuntu\ ubuntu.tar --version 2
+```
+
 ## Источники
 
 [^1]: https://docs.docker.com/engine/install/ubuntu/
 [^2]: https://docs.docker.com/desktop/setup/install/linux/ubuntu/
 [^3]: https://dockerhosting.ru/blog/ustanovka-docker-v-astra-linux/
+[^4]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
+[^5]: https://docs.docker.com/reference/cli/docker/image/save/

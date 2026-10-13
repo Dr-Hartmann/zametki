@@ -1,11 +1,14 @@
 # Удалить EFI раздел [Windows](Windows/Windows.md)
 
 ```sh
+# список накопителей, запомнить номер
 diskpart
-list disk                   # список накопителей, запомнить номер
-select disk <d>             # выбрать диск <d>
+list disk
+# выбрать диск <d>                   
+select disk <d>             
 list partition
-select partition <p>        # выбрать раздел <p>
+# выбрать раздел <p>
+select partition <p>       
 delete partition override
 ```
 

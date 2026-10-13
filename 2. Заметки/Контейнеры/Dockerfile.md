@@ -1,6 +1,6 @@
 # Dockerfile
 
-Docker может автоматически создавать образы, считывая инструкции из Dockerfile.
+[Docker](Docker.md) может автоматически создавать образы, считывая инструкции из Dockerfile.
 
 > **Dockerfile** — это текстовый документ, содержащий все команды, которые пользователь может вызвать в командной строке для создания образа.
 
@@ -38,7 +38,3 @@ CMD ["tree", "/app"]
 ```
 
 docker buildx build -t myapp:prod -f Dockerfile --dockerignore .dockerignore .
-
-## Источники
-
-[^1]: [Docker](Docker.md)

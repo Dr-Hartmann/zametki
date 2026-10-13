@@ -1,8 +1,8 @@
 # Discover
 
-## [Arch](Arch.md)
+## [Arch](Archlinux/Arch.md)
 
-Утилита для графического управления пакетами [pacman](Пакетный%20менеджер%20Pacman.md).
+Утилита для графического управления пакетами [pacman](Archlinux/Пакетный%20менеджер%20Pacman.md).
 
 ```sh
 # ???

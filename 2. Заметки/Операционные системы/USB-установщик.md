@@ -3,10 +3,11 @@
 ## [Windows](Windows/Windows.md)
 
 ```sh
-...
+https://rufus.ie/ru/
+wget ...
 ```
 
-## [Arch](Linux/Arch.md)
+## [Arch](Linux/Archlinux/Arch.md)
 
 ```sh
 # KDE
@@ -16,7 +17,7 @@ sudo pacman -S isoimagewriter
 ## [Ubuntu](Linux/Ubuntu.md)
 
 ```sh
-...
+ventoy...
 ```
 
 ## Источники
