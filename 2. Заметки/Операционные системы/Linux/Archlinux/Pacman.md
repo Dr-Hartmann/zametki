@@ -1,4 +1,6 @@
-# Пакетный менеджер Pacman
+# Pacman
+
+#TODO Пакетный менеджер 
 
 ## [Arch](Arch.md)
 

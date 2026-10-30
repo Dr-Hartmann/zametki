@@ -1,11 +1,19 @@
-# Подключение к Wi-Fi через NetworkManager в [Linux](Linux.md)
+# NetworkManager
 
-## Включение NetworkManager
+#TODO 
+
+[Linux](Linux.md)
+
+## [Arch](Archlinux/Arch.md)
 
 ```sh
 # Проверка доступности интерфейсов и установка пакета (если он был удален)
 sudo pacman -S --needed networkmanager
+```
 
+## Включение NetworkManager
+
+```sh
 # Отключение служб systemd-networkd, их сокетов и iwd
 sudo systemctl disable --now systemd-networkd.socket systemd-resolved.service systemd-resolved-monitor.socket systemd-resolved-varlink.socket systemd-networkd-varlink-metrics.socket systemd-networkd-resolve-hook.socket systemd-networkd-varlink.socket
 sudo systemctl disable --now systemd-networkd systemd-resolved iwd
