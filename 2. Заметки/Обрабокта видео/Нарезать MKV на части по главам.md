@@ -18,19 +18,10 @@ mkvmerge -o "output.mkv" --split parts:00:05:30.680-0:08:46.960000 "VTS_03_1.VOB
 ## Если есть VIDEO_TS.IFO и VIDEO_TS.BUP:
 
 ```sh
-./dvd-times.sh .
-```
-
-```sh
 cat > dvd-times.sh <<'EOF'
-...
-EOF
-###
-
 #!/bin/bash
 
 set -euo pipefail
-
 DVD_DIR="${1:-.}"
 
 # Получаем длительности из lsdvd
@@ -118,4 +109,7 @@ done
 
 IFS=,
 echo "${parts[*]}"
+EOF
+
+chmod +x dvd-times.sh
 ```

@@ -8,7 +8,7 @@ https://mouseml.github.io/blog/
 
 ## Установить принудительно
 
-### Windows
+### [Windows](../../Операционные%20системы/Windows/Windows.md)
 
 ```shell
 winget install Python.Python.3.13 --scope user --force --override "PrependPath=1 Include_pip=1"

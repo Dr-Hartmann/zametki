@@ -25,6 +25,8 @@
 | [`VOLUME`](https://docs.docker.com/reference/dockerfile/#volume)                    | Create volume mounts.                                                                                                                                                                                            |
 | [`WORKDIR`](https://docs.docker.com/reference/dockerfile/#workdir)                  | задает рабочую директорию внутри контейнера, где будут выполняться остальные команды                                                                                                                             |
 
+## [pip](../Программирование/Pyhton/pip.md)
+
 ```dockerfile
 FROM python:slim
 RUN apt-get update && apt-get install -y gcc && rm -rf /var/lib/apt/lists/*
@@ -35,6 +37,42 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 CMD ["tree", "/app"]
+```
+
+## [uv](../Программирование/Pyhton/uv.md)
+
+```dockerfile
+# Install uv
+FROM python:3.12-slim
+# FROM python:3.12-slim-trixie
+# ? best practice to pin to a specific uv version
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+
+# Disable development dependencies
+ENV UV_NO_DEV=1
+
+# Change the working directory to the `app` directory
+WORKDIR /app
+
+# Install dependencies
+RUN --mount=type=cache,target=/root/.cache/uv \
+    --mount=type=bind,source=uv.lock,target=uv.lock \
+    uv sync --frozen --no-install-project
+
+# # OR If you're using a workspace
+# RUN --mount=type=cache,target=/root/.cache/uv \
+#     --mount=type=bind,source=uv.lock,target=uv.lock \
+#     uv sync --frozen --no-install-workspace
+
+# Copy the project into the image
+COPY . /app
+
+# Sync the project
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv sync --locked
+
+# Presuming there is a `my_app` command provided by the project
+CMD ["uv", "run", "project_name"]
 ```
 
 docker buildx build -t myapp:prod -f Dockerfile --dockerignore .dockerignore .

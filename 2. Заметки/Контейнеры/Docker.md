@@ -8,14 +8,12 @@
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)
 
 ### Apt
-
 # Add Docker's official GPG key:
 sudo apt update
 sudo apt install ca-certificates curl
 sudo install -m 0755 -d /etc/apt/keyrings
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
 sudo chmod a+r /etc/apt/keyrings/docker.asc
-
 # Add the repository to Apt sources:
 sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
 Types: deb
@@ -27,15 +25,12 @@ Signed-By: /etc/apt/keyrings/docker.asc
 EOF
 
 sudo apt update
-
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
 ### Snap
-
 sudo snap install docker
 
 ### sudo по умолчанию
-
 # Добавляем текущего пользователя в группу docker
 sudo groupadd docker
 sudo usermod -aG docker $USER
@@ -43,32 +38,29 @@ newgrp docker
 
 # Проверяем права
 docker ps
-
 # Версии
-
 sudo docker compose version
 sudo docker version
-
-# ...
+# Проверяем статус запуска
 sudo systemctl status docker
 sudo systemctl start docker
 ```
+
+- https://docs.docker.com/desktop/setup/install/linux/ubuntu/
+- https://docs.docker.com/engine/install/ubuntu/
+- https://dockerhosting.ru/blog/ustanovka-docker-v-astra-linux/
 
 ## Тестовый контейнер
 
 ```sh
 # Запускаем тестовый контейнер
 docker run --rm hello-world
-
 # ???
 docker run -it ubuntu bash
-
 # Проверяем работу с сетью
 docker run --rm -d --name test-nginx -p 8080:80 nginx:alpine
-
 # Проверяем доступность
 curl http://localhost:8080
-
 # Останавливаем тестовый контейнер
 docker stop test-nginx
 ```
@@ -76,18 +68,17 @@ docker stop test-nginx
 ## Остановить службу
 
 ```sh
-# ???
+# systemd
 systemctl list-unit-files | grep -i docker
 sudo systemctl stop docker
 sudo systemctl disable docker
-
-# ???
-sudo snap stop --disable docker
-sudo snap start --enable docker
-
-# ???
+# отключение сокетов
 systemctl status docker
 sudo systemctl disable --now docker.service docker.socket
+
+# snap
+sudo snap stop --disable docker
+sudo snap start --enable docker
 ```
 
 ## Команды
@@ -97,14 +88,12 @@ sudo systemctl disable --now docker.service docker.socket
 docker ps
 # список неактивных контейнеров
 docker ps -a
-
 # Список всех локально сохраненных образов
 docker images
-
-# ???
+# Удалить один или несколько контейнеров
 docker rm ...
+# Удалить один или несколько образов
 docker rmi ...
-
 # остановить все контейнеры
 docker stop $(docker ps -q)
 ```
@@ -162,8 +151,6 @@ docker stop $(docker ps -q)
 | `docker port`    | Показать сопоставление портов хоста и контейнера                            |
 | `docker rename`  | Переименовать существующий контейнер                                        |
 | `docker restart` | Перезапустить один или несколько контейнеров                                |
-| `docker rm`      | Удалить один или несколько контейнеров                                      |
-| `docker rmi`     | Удалить один или несколько образов                                          |
 | `docker save`    | Сохранить один или несколько образов в tar-архив                            |
 | `docker start`   | Запустить один или несколько остановленных контейнеров                      |
 | `docker stats`   | Отображать нагрузку на систему (ЦП, ОЗУ) контейнерами в реальном времени    |
@@ -201,17 +188,14 @@ docker stop $(docker ps -q)
 
 ## Docker и архивированные образы
 
-### Создать архив образа
-
 ```sh
+# Создать архив образа
 docker save -o postgres.tar postgres:18-alpine postgres:16-alpine
-```
-
-### Загрузить в Docker локальный архивированный образ
-
-```sh
+# Загрузить в Docker локальный архивированный образ
 docker load -i postgres.tar
 ```
+
+- https://docs.docker.com/reference/cli/docker/image/save/
 
 ## Переместить Docker на другой диск
 
@@ -247,6 +231,8 @@ wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar 
 
 И вот только теперь именно под Windows ваш Docker будет храниться все свое барахло именно по пути D:\Programs\Docker\.
 
+- [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
+
 ### [Ubuntu](../Операционные%20системы/Linux/Ubuntu.md)
 
 Аналогично можно перенести и Ubuntu, и другие истории с wsl/Docker куда вам надо:
@@ -254,11 +240,3 @@ wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar 
 ```bash
 wsl --export Ubuntu ubuntu.tarwsl --unregister Ubuntuwsl --import Ubuntu D:\wslStore\Ubuntu\ ubuntu.tar --version 2
 ```
-
-## Источники
-
-[^1]: https://docs.docker.com/engine/install/ubuntu/
-[^2]: https://docs.docker.com/desktop/setup/install/linux/ubuntu/
-[^3]: https://dockerhosting.ru/blog/ustanovka-docker-v-astra-linux/
-[^4]: [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
-[^5]: https://docs.docker.com/reference/cli/docker/image/save/

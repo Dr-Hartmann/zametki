@@ -1,5 +1,8 @@
 # uv
 
+... [Python](Python.md)
+## [Linux](../../Операционные%20системы/Linux/Linux.md)
+
 ```sh
 # Use `curl` to download the script and execute it with `sh`:
 curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -11,7 +14,4 @@ curl -LsSf https://astral.sh/uv/0.11.28/install.sh | sh
 
 ## Источники
 
-## Источники
-
-[^1]: [Python](Python.md)
-[^2]: https://docs.astral.sh/uv/getting-started/installation/#installation-methods
+[^1]: https://docs.astral.sh/uv/getting-started/installation/#installation-methods
