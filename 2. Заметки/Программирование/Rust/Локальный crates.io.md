@@ -1,10 +1,10 @@
 # Локальный crates.io
 
-- Создать репозиторий `local-crates-io`, в котором будут храниться все необходимые зависимости
+- Создать [Git](../../Системы%20контроля%20версий/Git.md)-репозиторий [Rust](Rust.md) `local-crates-io`, в котором будут храниться все необходимые зависимости
 - `cargo add ...` для всего, что нужно.
 
 ```sh
-mkdir crates.io # папка для хранения зависимостей (для удобства)
+mkdir local-crates.io # папка для хранения зависимостей (для удобства)
 ```
 
 - Переместить файл `Cargo.toml` в целевую папку (при сохранении зависимостей все файлы будут там же, где и `Cargo.toml` с ними), создать в корне файл с `workspace`:
@@ -12,7 +12,7 @@ mkdir crates.io # папка для хранения зависимостей (�
 ```sh
 // корневой файл Cargo.toml
 [workspace]
-members = ["crates.io"]
+members = ["local-crates.io"]
 
 // Cargo.toml в подпапке
 [package]
@@ -34,7 +34,7 @@ cargo install cargo-local-registry
 rustup update stable
 cargo update
 
-cd crates.io
+cd local-crates.io
 cargo local-registry --sync registry # упаковать зависимости в файлы `.crate`
 
 git add . && git commit -m "new pack"
@@ -45,11 +45,11 @@ git push
 
 ```sh
 [source.crates-io]
-registry = 'sparse+https://index.crates.io/'
+registry = 'sparse+https://index.local-crates.io/'
 replace-with = "rust-local-registry"
 
 [source.rust-local-registry]
-local-registry = "local-crates-io/crates.io"
+local-registry = "local-crates-io/local-crates.io"
 ```
 
 - В папке своего проекта открыть терминал и склонировать репозиторий с зависимостями как подмодуль:
@@ -73,8 +73,3 @@ git submodule update --init --recursive --remote --depth 10
 # может потребоваться --offline
 cargo run
 ```
-
-## Источники
-
-[^1]: [Rust](Rust.md)
-[^2]: [Git](../../Системы%20контроля%20версий/Git.md)

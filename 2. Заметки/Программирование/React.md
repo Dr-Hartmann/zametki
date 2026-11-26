@@ -8,13 +8,16 @@ React отвечает в основном за компоненты и их с�
 
 ! Create React App официально deprecated, заменён на `create-react-router`.
 
-## ???
+## [Ubuntu](../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
 
 ```sh
-# Ubuntu
 sudo apt install nodejs
 sudo apt install npm
+```
 
+## Get Started
+
+```sh
 node -v
 npm --version
 
@@ -25,7 +28,7 @@ npx create-react-router@latest my-react-app --template remix-run/react-router-te
 npx create-expo-app@latest
 
 # Здесь:
-# my-react-app — имя вашего проекта
+# my-react-app — имя проекта
 # --template react — указываем, что хотим шаблон React
 
 # ручная сборка, страницы без маршрутизации
@@ -39,6 +42,11 @@ npm run dev
 # ???
 # npm run build
 ```
+
+- https://metanit.com/web/react/1.1.php
+- https://react.dev/learn/creating-a-react-app
+
+## [Docker](../Контейнеры/Docker.md)
 
 ```sh
 docker build -t my-react-app .
@@ -109,11 +117,3 @@ yandex-ui,
 Korus-UI
 arui-feather
 Semantic-UI-React
-
-## Источники
-
-[^1]: [Creating a React App – React](https://react.dev/learn/creating-a-react-app)
-[^2]: [React | Введение](https://metanit.com/web/react/1.1.php)
-[^3]: 
-[^4]: 
-[^5]: 

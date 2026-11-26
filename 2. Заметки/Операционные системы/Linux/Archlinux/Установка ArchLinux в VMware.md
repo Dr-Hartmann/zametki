@@ -1,5 +1,7 @@
 # Установка [ArchLinux](Arch.md) в VMware
 
+- https://wiki.archlinux.org/title/Installation_guide
+
 ## Подготовка виртуальной машины
 
 - Скачать ISO: archlinux.org/download
@@ -179,7 +181,3 @@ umount -R /mnt
 shutdown now
 # вынуть установочный носитель
 ```
-
-## Источники
-
-[^1]: https://wiki.archlinux.org/title/Installation_guide

@@ -31,7 +31,5 @@ curl -X POST https://api.tavily.com/search \
 	-d '{"query": "Последние новости из России"}'
 ```
 
-## Источники
-
-[^1]: https://app.tavily.com/home
-[^2]: https://docs.tavily.com/documentation/api-reference/introduction
+- https://app.tavily.com/home
+- https://docs.tavily.com/documentation/api-reference/introduction

@@ -2,17 +2,19 @@
 
 https://mouseml.github.io/blog/
 
-```sh
-...
-```
-
-## Установить принудительно
+## Установка
 
 ### [Windows](../../Операционные%20системы/Windows/Windows.md)
 
 ```shell
 winget install Python.Python.3.13 --scope user --force --override "PrependPath=1 Include_pip=1"
 python --version
+```
+
+### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+
+```sh
+...
 ```
 
 ## Основные команды Python

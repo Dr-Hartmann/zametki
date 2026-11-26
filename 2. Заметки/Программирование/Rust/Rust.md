@@ -1,21 +1,20 @@
 # Rust
 
-## Установка и удаление
+...
 
-### Windows
+## Установка
+
+- https://rust-lang.org/
+- https://rust-lang.org/learn/
+
+### [Windows](../../Операционные%20системы/Windows/Windows.md)
 
 ```sh
 C++ v14
 #TODO
 ```
 
-### Arch
-
-```sh
-...
-```
-
-### Ubuntu
+### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
 
 ```sh
 sudo apt update && sudo apt install curl build-essential -y
@@ -31,8 +30,3 @@ rustc --version
 # удаление
 rustup self uninstall
 ```
-
-## Источники
-
-[^1]: https://rust-lang.org/
-[^2]: https://rust-lang.org/learn/

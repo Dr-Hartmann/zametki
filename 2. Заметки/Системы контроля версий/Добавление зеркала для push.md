@@ -1,5 +1,7 @@
 # Добавление зеркала для push
 
+[Git](Git.md)
+
 ```sh
 # Проверить список текущих удалённых репозиториев и их URL
 git remote -v
@@ -19,7 +21,3 @@ git remote set-url --add --push origin <основной URL>
 # Связать локальную ветку с origin и отправить изменения в оба репозитория
 git push --set-upstream origin main
 ```
-
-## Источники
-
-[^1]: [[Git]]

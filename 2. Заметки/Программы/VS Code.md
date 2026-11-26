@@ -1,6 +1,6 @@
 # VS Code
 
-.prettierrc
+## .prettierrc
 
 ```
 {
@@ -10,7 +10,7 @@
 }
 ```
 
-.editorconfig
+## .editorconfig
 
 ```sh
 root = true
@@ -21,7 +21,7 @@ indent_size = 2
 end_of_line = lf
 ```
 
-.settings.json
+## user > .settings.json
 
 ```sh
 # чтобы внутренние процессы убивались при закрытии

@@ -1,10 +1,9 @@
 # CSharp
 
-...
-[VS Code](../Программы/VS%20Code.md)
+## [Linux](../Операционные%20системы/Linux/Linux.md)
 
 ```sh
-dotnet new console -n example-csharp && cd example-csharp && git init && dotnet new gitignore && git add . && git commit -m "Initial commit"
+dotnet new console -n example-cs && cd example-cs && git init && dotnet new gitignore && git add . && git commit -m "Init"
 ```
 
 ## .editorconfig

@@ -14,7 +14,7 @@ wget ...
 sudo pacman -S isoimagewriter
 ```
 
-## [Ubuntu](Linux/Ubuntu.md)
+## [Ubuntu](Linux/Ubuntu/Ubuntu.md)
 
 ```sh
 ventoy...

@@ -1,4 +1,4 @@
-# Пример нейронной сети на Python
+# Пример нейронной сети на [Python](../Программирование/Pyhton/Python.md)
 
 ## Вычисление XOR
 
@@ -111,4 +111,3 @@ print(np.round(pred_out))
 ## Источники
 
 [^1]: [Как написать простейшую нейросеть на python, простыми словами о сложном / Хабр](https://habr.com/ru/companies/bothub/articles/948344/)
-[^2]: [[../Программирование/Pyhton/Python|Python]]

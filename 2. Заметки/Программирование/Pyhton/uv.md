@@ -12,6 +12,4 @@ wget -qO- https://astral.sh/uv/install.sh | sh
 curl -LsSf https://astral.sh/uv/0.11.28/install.sh | sh
 ```
 
-## Источники
-
-[^1]: https://docs.astral.sh/uv/getting-started/installation/#installation-methods
+- https://docs.astral.sh/uv/getting-started/installation/#installation-methods

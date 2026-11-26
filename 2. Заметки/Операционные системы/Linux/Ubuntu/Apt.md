@@ -2,7 +2,7 @@
 
 #TODO Пакетный менеджер 
 
-## [Ubuntu](Ubuntu.md)
+## [Ubuntu](Ubuntu/Ubuntu.md)
 
 ```sh
 # ???

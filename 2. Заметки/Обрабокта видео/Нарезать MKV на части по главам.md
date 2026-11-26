@@ -1,6 +1,6 @@
 # Нарезать MKV на части по главам
 
-## [Ubuntu](Ubuntu.md)
+## [Ubuntu](../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
 
 ```sh
 sudo apt install mkvtoolnix
