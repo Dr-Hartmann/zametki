@@ -1,5 +1,7 @@
 # USB-установщик
 
+- https://apps.kde.org/isoimagewriter/
+
 ## [Windows](Windows/Windows.md)
 
 ```sh
@@ -19,7 +21,3 @@ sudo pacman -S isoimagewriter
 ```sh
 ventoy...
 ```
-
-## Источники
-
-[^1]: https://apps.kde.org/isoimagewriter/

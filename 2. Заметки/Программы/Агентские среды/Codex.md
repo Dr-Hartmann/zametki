@@ -2,14 +2,6 @@
 
 - https://linuxcapable.com/how-to-install-codex-cli-on-ubuntu-linux/
 
-## [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
-
-```sh
-sudo apt update && sudo apt upgrade
-sudo apt install bubblewrap
-sudo apt install curl ca-certificates
-```
-
 ## Установка
 
 ### [Linux](../../Операционные%20системы/Linux/Linux.md)
@@ -25,8 +17,16 @@ printf 'exit status: %s\n' "$?"
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```
 
-### [npm](../npm.md)
+### [npm](../Пакеты/npm.md)
 
 ```sh
 npm install -g @openai/codex
+```
+
+### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+
+```sh
+sudo apt update && sudo apt upgrade
+sudo apt install bubblewrap
+sudo apt install curl ca-certificates
 ```
