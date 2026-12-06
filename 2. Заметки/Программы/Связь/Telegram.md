@@ -2,7 +2,7 @@
 
 - https://desktop.telegram.org/
 
-## [Linux](../Операционные%20системы/Linux/Linux.md)
+## [Linux](../../Операционные%20системы/Linux/Linux.md)
 
 ```sh
 wget -O tsetup.tar.xz "https://telegram.org"
