@@ -1,10 +1,8 @@
 # NetworkManager
 
-#TODO 
+#TODO ... [Linux](Linux.md) ...
 
-[Linux](Linux.md)
-
-## [Arch](Archlinux/Arch.md)
+## [Pacman](Pacman.md)
 
 ```sh
 # Проверка доступности интерфейсов и установка пакета (если он был удален)

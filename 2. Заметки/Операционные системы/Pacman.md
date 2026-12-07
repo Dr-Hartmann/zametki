@@ -1,8 +1,6 @@
 # Pacman
 
-#TODO Пакетный менеджер 
-
-## [Arch](Arch.md)
+#TODO Пакетный менеджер [Linux](Linux.md) ...
 
 ```sh
 sudo nano /etc/pacman.conf

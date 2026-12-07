@@ -2,7 +2,7 @@
 
 ## Установка
 
-### [Ubuntu](../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1)
@@ -233,7 +233,7 @@ wsl --import docker-desktop-data D:\Programs\Docker\ D:\docker-desktop-data.tar 
 
 - [Перенос Docker на другой диск в Windows / Хабр](https://habr.com/ru/articles/766498/)
 
-### [Ubuntu](../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 Аналогично можно перенести и Ubuntu, и другие истории с wsl/Docker куда вам надо:
 

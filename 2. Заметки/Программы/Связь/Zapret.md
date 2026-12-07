@@ -4,7 +4,7 @@
 
 - https://github.com/Flowseal/zapret-discord-youtube
 
-## [Linux](../../Операционные%20системы/Linux/Linux.md)
+## [Linux](../../Операционные%20системы/Linux.md)
 
 - https://github.com/Sergeydigl3/zapret-discord-youtube-linux
 

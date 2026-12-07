@@ -1,6 +1,6 @@
 # fastfetch
 
-## [Ubuntu](Ubuntu/Ubuntu.md)
+## [Apt](Apt.md)
 
 ```sh
 sudo apt install fastfetch

@@ -9,14 +9,14 @@ https://rufus.ie/ru/
 wget ...
 ```
 
-## [Arch](Linux/Archlinux/Arch.md)
+## [Pacman](Pacman.md)
 
 ```sh
 # KDE
 sudo pacman -S isoimagewriter
 ```
 
-## [Ubuntu](Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](Ubuntu.md)
 
 ```sh
 ventoy...

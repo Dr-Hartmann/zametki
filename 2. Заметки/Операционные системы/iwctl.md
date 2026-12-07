@@ -1,8 +1,6 @@
 # iwctl
 
-#TODO 
-
-[Linux](Linux.md)
+#TODO  ... [Linux](Linux.md) ...
 
 ## Переход на systemd-networkd + iwd
 

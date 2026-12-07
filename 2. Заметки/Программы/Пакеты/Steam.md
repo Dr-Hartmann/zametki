@@ -2,7 +2,7 @@
 
 ## Установка
 
-### [Arch](../../Операционные%20системы/Linux/Archlinux/Arch.md)
+### [Arch](../../Операционные%20системы/Arch.md)
 
 ```sh
 #TODO
@@ -13,7 +13,7 @@ sudo pacman -S mesa
 sudo pacman -S lib32-mesa
 ```
 
-### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 # как debian пакет

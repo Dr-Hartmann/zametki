@@ -1,6 +1,6 @@
 # Unity
 
-## [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo install -d /etc/apt/keyrings

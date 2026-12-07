@@ -11,7 +11,7 @@ winget install Python.Python.3.13 --scope user --force --override "PrependPath=1
 python --version
 ```
 
-### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 ...

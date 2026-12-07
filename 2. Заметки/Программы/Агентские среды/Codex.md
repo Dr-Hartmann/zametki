@@ -4,14 +4,14 @@
 
 ## Установка
 
-### [Linux](../../Операционные%20системы/Linux/Linux.md)
+### [Linux](../../Операционные%20системы/Linux.md)
 
 ```sh
 bwrap --unshare-user --ro-bind / / --proc /proc --dev /dev true
 printf 'exit status: %s\n' "$?"
 ```
 
-### [curl](../../Операционные%20системы/Linux/curl.md)
+### [curl](../../Операционные%20системы/curl.md)
 
 ```sh
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
@@ -23,7 +23,7 @@ curl -fsSL https://chatgpt.com/codex/install.sh | sh
 npm install -g @openai/codex
 ```
 
-### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt update && sudo apt upgrade

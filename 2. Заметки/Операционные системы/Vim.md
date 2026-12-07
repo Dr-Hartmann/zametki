@@ -1,7 +1,5 @@
 # Vim
 
-...
-
 | Режим      | Команда               | Действие                                                           |
 | ---------- | --------------------- | ------------------------------------------------------------------ |
 | Командный  | `:wq <имя_файла>`     | Сохранить изменения в файл с указанным именем и выйти из редактора |
@@ -19,14 +17,16 @@
 |            | `P`                   |                                                                    |
 | Нормальный | `u`                   | Отменить последнее действие (Undo)                                 |
 
-## [Ubuntu](Ubuntu/Ubuntu.md)
+## [Apt](Apt.md)
+
+```sh
+sudo apt install vim-gtk3
+```
+
+## [Linux](Linux.md)
 
 ```sh
 vim --version | grep clipboard
-
-sudo apt update
-sudo apt install vim-gtk3
-
 vim ~/.vimrc
 set clipboard=unnamedplus
 ```

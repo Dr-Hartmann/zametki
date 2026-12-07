@@ -14,7 +14,7 @@ C++ v14
 #TODO
 ```
 
-### [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+### [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt update && sudo apt install curl build-essential -y

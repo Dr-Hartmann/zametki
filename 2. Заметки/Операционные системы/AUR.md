@@ -1,6 +1,8 @@
 # AUR
 
-## [Arch](Archlinux/Arch.md)
+ - https://wiki.archlinux.org/title/Arch_User_Repository
+ 
+## [Pacman](Pacman.md)
 
 ```sh
 sudo pacman -S --needed base-devel git
@@ -11,7 +13,3 @@ makepkg -si
 # пример
 ...
 ```
-
-## Источники
-
-[^1]: https://wiki.archlinux.org/title/Arch_User_Repository

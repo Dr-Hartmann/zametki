@@ -1,7 +1,7 @@
 # uv
 
 ... [Python](Python.md)
-## [Linux](../../Операционные%20системы/Linux/Linux.md)
+## [Linux](../../Операционные%20системы/Linux.md)
 
 ```sh
 # Use `curl` to download the script and execute it with `sh`:

@@ -2,7 +2,7 @@
 
 - https://flathub.org/en/apps/io.github.radiolamp.mangojuice
 
-## [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 - `Shift_R + F12` или `Shift_R + F1` — включить / выключить оверлей.
 - `Shift_R + F11` — сменить положение на экране.

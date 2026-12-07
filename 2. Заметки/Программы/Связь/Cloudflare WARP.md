@@ -2,7 +2,7 @@
 
 - https://pkg.cloudflareclient.com/
 
-## [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 # установка

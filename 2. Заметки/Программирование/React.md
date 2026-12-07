@@ -8,7 +8,7 @@ React отвечает в основном за компоненты и их с�
 
 ! Create React App официально deprecated, заменён на `create-react-router`.
 
-## [Ubuntu](../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt install nodejs

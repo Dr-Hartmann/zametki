@@ -1,6 +1,6 @@
 # Inkscape
 
-## [Ubuntu](../../Операционные%20системы/Linux/Ubuntu/Ubuntu.md)
+## [Ubuntu](../../Операционные%20системы/Ubuntu.md)
 
 ```sh
 sudo apt install software-properties-common -y
