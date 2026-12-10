@@ -1,6 +1,6 @@
 # Tavily
 
-## [Windows](../Операционные%20системы/Windows/Windows.md)
+## [Windows](../Операционные%20системы/Windows.md)
 
 ```sh
 curl.exe -X POST https://api.tavily.com/search `

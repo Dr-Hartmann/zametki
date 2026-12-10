@@ -25,7 +25,7 @@
 | [`VOLUME`](https://docs.docker.com/reference/dockerfile/#volume)                    | Create volume mounts.                                                                                                                                                                                            |
 | [`WORKDIR`](https://docs.docker.com/reference/dockerfile/#workdir)                  | задает рабочую директорию внутри контейнера, где будут выполняться остальные команды                                                                                                                             |
 
-## [pip](../Программирование/Pyhton/pip.md)
+## [pip](../Программирование/pip.md)
 
 ```dockerfile
 FROM python:slim
@@ -39,7 +39,7 @@ COPY . .
 CMD ["tree", "/app"]
 ```
 
-## [uv](../Программирование/Pyhton/uv.md)
+## [uv](../Программирование/uv.md)
 
 ```dockerfile
 # Install uv

@@ -2,7 +2,7 @@
 
 - https://apps.kde.org/isoimagewriter/
 
-## [Windows](Windows/Windows.md)
+## [Windows](Windows.md)
 
 ```sh
 https://rufus.ie/ru/

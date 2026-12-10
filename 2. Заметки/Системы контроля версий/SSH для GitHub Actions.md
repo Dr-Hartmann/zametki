@@ -1,6 +1,6 @@
 # SSH для GitHub Actions
 
-1. Чтобы сгенерировать [[../SSH-ключ]] специально для GitHub Actions, используйте следующую команду в терминале (на Linux, macOS или в Git Bash на Windows):
+1. Чтобы сгенерировать [[SSH-ключ]] специально для GitHub Actions, используйте следующую команду в терминале (на Linux, macOS или в Git Bash на Windows):
 
 ```bash
 ssh-keygen -t ed25519 -C "github-actions-deploy" -f ~/.ssh/github_deploy_key
@@ -25,4 +25,4 @@ cat ~/.ssh/github_deploy_key.pub
 
 ## Источники
 
-[^1]: [Git](../Git.md)
+[^1]: [Git](Git.md)

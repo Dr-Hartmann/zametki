@@ -1,6 +1,6 @@
 # Zapret
 
-## [Windows](Windows/Windows.md)
+## [Windows](../../Операционные%20системы/Windows.md)
 
 - https://github.com/Flowseal/zapret-discord-youtube
 

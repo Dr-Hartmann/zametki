@@ -199,7 +199,7 @@ docker load -i postgres.tar
 
 ## Переместить Docker на другой диск
 
-### [Windows](../Операционные%20системы/Windows/Windows.md)
+### [Windows](../Операционные%20системы/Windows.md)
 
 ```sh
 # выключаем wsl

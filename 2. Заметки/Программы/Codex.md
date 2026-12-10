@@ -17,7 +17,7 @@ printf 'exit status: %s\n' "$?"
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 ```
 
-### [npm](../Пакеты/npm.md)
+### [npm](npm.md)
 
 ```sh
 npm install -g @openai/codex

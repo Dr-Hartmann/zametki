@@ -4,7 +4,7 @@ https://mouseml.github.io/blog/
 
 ## Установка
 
-### [Windows](../../Операционные%20системы/Windows/Windows.md)
+### [Windows](../../Операционные%20системы/Windows.md)
 
 ```shell
 winget install Python.Python.3.13 --scope user --force --override "PrependPath=1 Include_pip=1"

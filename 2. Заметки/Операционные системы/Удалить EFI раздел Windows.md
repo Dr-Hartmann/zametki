@@ -1,4 +1,4 @@
-# Удалить EFI раздел [Windows](Windows/Windows.md)
+# Удалить EFI раздел [Windows](Windows.md)
 
 ```sh
 # список накопителей, запомнить номер

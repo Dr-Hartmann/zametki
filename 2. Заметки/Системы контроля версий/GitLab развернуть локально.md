@@ -14,7 +14,7 @@ docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 9. `git remote add origin <http://localhost:8929/root/cicdexample>`
 10. `git push -u origin main`
 
-При необходимости можно достать свой [[../SSH-ключ|SSH-ключ]] и вписать в профиль.
+При необходимости можно достать свой [[SSH-ключ|SSH-ключ]] и вписать в профиль.
 
 ## Регистрация раннера
 
@@ -22,5 +22,5 @@ docker exec -it gitlab grep 'Password:' /etc/gitlab/initial_root_password
 
 ## Источники
 
-[^1]: [Git](../Git.md)
+[^1]: [Git](Git.md)
 [^2]: https://habr.com/ru/companies/otus/articles/904236/

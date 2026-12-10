@@ -7,7 +7,7 @@
 - https://rust-lang.org/
 - https://rust-lang.org/learn/
 
-### [Windows](../../Операционные%20системы/Windows/Windows.md)
+### [Windows](../../Операционные%20системы/Windows.md)
 
 ```sh
 C++ v14

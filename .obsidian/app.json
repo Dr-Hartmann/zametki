@@ -20,5 +20,6 @@
   "showLineNumber": false,
   "rightToLeft": false,
   "showUnsupportedFiles": true,
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "useTab": false
 }

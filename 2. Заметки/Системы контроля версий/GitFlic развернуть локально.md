@@ -58,4 +58,4 @@ git push -u origin main
 
 ## Источники
 
-[^1]: [Git](../Git.md)
+[^1]: [Git](Git.md)

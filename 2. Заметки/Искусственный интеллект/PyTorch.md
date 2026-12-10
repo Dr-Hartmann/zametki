@@ -1,3 +1,3 @@
 # PyTorch
 
-[Python](../Программирование/Pyhton/Python.md)
+[Python](../Программирование/Python.md)
